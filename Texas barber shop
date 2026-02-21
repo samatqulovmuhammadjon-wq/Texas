@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Texas Barbershop</title>
+<style>
+body{
+    margin:0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #111, #333);
+    color:white;
+    text-align:center;
+    overflow-x:hidden;
+}
+
+header{
+    background:black;
+    padding:25px;
+    font-size:32px;
+    font-weight:bold;
+    text-transform: uppercase;
+    letter-spacing:2px;
+    animation: slideDown 1s ease;
+}
+
+@keyframes slideDown {
+    0% {transform: translateY(-100px); opacity:0;}
+    100% {transform: translateY(0); opacity:1;}
+}
+
+.section{
+    padding:50px 20px;
+}
+
+.card{
+    background:#222;
+    margin:20px auto;
+    padding:25px;
+    width:260px;
+    border-radius:12px;
+    transition: transform 0.3s, background 0.3s;
+}
+
+.card:hover{
+    transform: scale(1.05);
+    background: #333;
+}
+
+button{
+    background: gold;
+    border:none;
+    padding:14px 25px;
+    margin:12px;
+    font-size:17px;
+    border-radius:6px;
+    cursor:pointer;
+    transition: transform 0.2s, background 0.2s;
+}
+
+button:hover{
+    transform: scale(1.1);
+    background: #ffcd00;
+}
+
+.fadeIn{
+    opacity:0;
+    animation: fadeUp 1s forwards;
+}
+
+.fadeUp:nth-child(1){animation-delay:0.2s;}
+.fadeUp:nth-child(2){animation-delay:0.4s;}
+.fadeUp:nth-child(3){animation-delay:0.6s;}
+.fadeUp:nth-child(4){animation-delay:0.8s;}
+
+@keyframes fadeUp{
+    to {opacity:1; transform: translateY(0);}
+    from {opacity:0; transform: translateY(30px);}
+}
+</style>
+</head>
+<body>
+
+<header>TEXAS BARBERSHOP</header>
+
+<div class="section">
+<h2 class="fadeUp">Xizmatlar</h2>
+
+<div class="card fadeUp">Soch olish – 30 000 so'm</div>
+<div class="card fadeUp">Soqol olish – 15 000 so'm</div>
+<div class="card fadeUp">Maska – 20 000 so'm</div>
+<div class="card fadeUp">Massaj – 20 000 so'm</div>
+</div>
+
+<div class="section">
+<h2 class="fadeUp">Bog'lanish</h2>
+
+<a href="tel:+998930871824"><button class="fadeUp">📞 Qo'ng'iroq</button></a>
+<a href="https://wa.me/998930871824" target="_blank"><button class="fadeUp">💬 WhatsApp</button></a>
+<a href="https://t.me/username" target="_blank"><button class="fadeUp">📩 Telegram</button></a>
+<a href="https://instagram.com/barber_shop_o11" target="_blank"><button class="fadeUp">📸 Instagram</button></a>
+
+<p class="fadeUp">Puchug'oy mahallasi</p>
+<p class="fadeUp">Ish vaqti: 09:00 – 22:00</p>
+
+</div>
+
+</body>
+</html>
